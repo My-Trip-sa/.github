@@ -2,6 +2,7 @@ name: Bug report
 description: Report something broken — what happened vs. what you expected.
 title: "[Bug]: "
 labels: ["bug"]
+type: Bug
 projects: ["My-Trip-sa/1"]
 body:
   - type: input
@@ -16,7 +17,8 @@ body:
     id: area
     attributes:
       label: Area
-      description: Which part of the project?
+      description: Which parts are affected? Pick all that apply.
+      multiple: true
       options:
         - Backend (mytrip-api)
         - App (mytrip-app)

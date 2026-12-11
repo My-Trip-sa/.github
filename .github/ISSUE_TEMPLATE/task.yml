@@ -2,6 +2,7 @@ name: Task
 description: Log a task — what you're working on, with description and details.
 title: "[Task]: "
 labels: ["task"]
+type: Task
 projects: ["My-Trip-sa/1"]
 body:
   - type: input
@@ -23,7 +24,8 @@ body:
     id: area
     attributes:
       label: Area
-      description: Which part of the project?
+      description: Which parts does this touch? Pick all that apply.
+      multiple: true
       options:
         - Backend (mytrip-api)
         - App (mytrip-app)
