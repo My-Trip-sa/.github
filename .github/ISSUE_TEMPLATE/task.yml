@@ -1,0 +1,53 @@
+name: Task
+description: Log a task — what you're working on, with description and details.
+title: "[Task]: "
+labels: ["task"]
+body:
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      description: One line — what is this task?
+      placeholder: e.g. Add pull-to-refresh on the tickets list
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What needs doing, and why. Add context, links, screenshots.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which part of the project?
+      options:
+        - Backend (mytrip-api)
+        - App (mytrip-app)
+        - AI (mytrip-ai)
+        - Frontend (mytrip-frontend)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: How do we know this task is done?
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: false
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - Low
+        - Medium
+        - High
+    validations:
+      required: false
