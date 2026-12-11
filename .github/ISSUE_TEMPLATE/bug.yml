@@ -1,0 +1,63 @@
+name: Bug report
+description: Report something broken — what happened vs. what you expected.
+title: "[Bug]: "
+labels: ["bug"]
+projects: ["My-Trip-sa/1"]
+body:
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      description: One line — what's broken?
+      placeholder: e.g. App crashes when opening a ticket with no flight number
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which part of the project?
+      options:
+        - Backend (mytrip-api)
+        - App (mytrip-app)
+        - AI (mytrip-ai)
+        - Frontend (mytrip-frontend)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Exact steps so someone else can hit the same bug.
+      placeholder: |
+        1. Go to ...
+        2. Tap ...
+        3. See ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What should have happened?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What actually happened? Include error messages, screenshots, logs.
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - Low (minor / cosmetic)
+        - Medium (feature broken, workaround exists)
+        - High (blocks a key flow, no workaround)
+        - Critical (data loss / app unusable)
+    validations:
+      required: true
