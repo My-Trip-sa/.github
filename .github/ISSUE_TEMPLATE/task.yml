@@ -2,6 +2,7 @@ name: Task
 description: Log a task — what you're working on, with description and details.
 title: "[Task]: "
 labels: ["task"]
+projects: ["My-Trip-sa/1"]
 body:
   - type: input
     id: summary
